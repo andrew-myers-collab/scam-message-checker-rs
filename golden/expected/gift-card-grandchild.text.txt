@@ -1,0 +1,41 @@
+MESSAGE CHECK
+Result: MANY warning signs found (score 8)
+
+[SCM001] Rushes you to act (weight 2)
+      The message tries to make you hurry. Scammers do this so you do
+      not stop to think. Real offices give you time to check.
+      Found: "help. Please act now and buy 4 gift"
+
+[SCM003] Asks for an odd way to pay (weight 3)
+      The message names a payment method that is hard to undo, such as
+      gift cards, a wire, or crypto. Scammers like these because the
+      money is hard to get back.
+      Found: "now and buy 4 gift cards at the store."
+
+[SCM006] Asks you to keep it secret (weight 2)
+      The message tells you not to talk to anyone. Scammers want you
+      alone so no one can warn you.
+      Found: "back. Please do not tell anyone, not even Mom."
+
+[SCM008] Claims to be an authority or a family member (weight 1)
+      The message names an agency, a bank, or a relative in need, and it
+      also hurries you, threatens you, or asks for odd payment.
+      Found: "it is me, your grandchild. I am in"
+
++----------------------------------------------------------------------+
+| WHAT TO DO NOW                                                       |
+| 1. Do not click, reply, or call the number in the message (CISA,     |
+|    Recognize and Report Phishing).                                   |
+| 2. Contact the organization with a phone number or site you already  |
+|    trust, such as the number on your card or your bill (FTC consumer |
+|    advice).                                                          |
+| 3. Never pay with gift cards, a wire transfer, or crypto because     |
+|    someone demands it (FTC consumer advice).                         |
+| 4. If you paid or gave a code, call your bank or card issuer at      |
+|    once.                                                             |
+| 5. Report scams to the FTC (ReportFraud.ftc.gov) in the United       |
+|    States, or to your national consumer authority elsewhere.         |
++----------------------------------------------------------------------+
+
+No warning signs found does not mean the message is safe. Check with
+someone you trust.

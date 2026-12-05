@@ -1,0 +1,9 @@
+SCM003 - Asks for an odd way to pay (weight 3)
+
+The message names a payment method that is hard to undo, such as gift
+cards, a wire, or crypto. Scammers like these because the money is hard
+to get back.
+
+Gift cards, prepaid cards, wire transfers, crypto, payment apps, and
+cash by courier are hard to trace and hard to reverse. Real offices do
+not demand them. If someone tells you to pay this way, stop.

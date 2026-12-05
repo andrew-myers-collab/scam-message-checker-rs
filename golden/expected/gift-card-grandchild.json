@@ -1,0 +1,42 @@
+{
+  "band": "many",
+  "score": 8,
+  "findings": [
+    {
+      "rule": "SCM001",
+      "weight": 2,
+      "title": "Rushes you to act",
+      "why": "The message tries to make you hurry. Scammers do this so you do not stop to think. Real offices give you time to check.",
+      "snippet": "help. Please act now and buy 4 gift"
+    },
+    {
+      "rule": "SCM003",
+      "weight": 3,
+      "title": "Asks for an odd way to pay",
+      "why": "The message names a payment method that is hard to undo, such as gift cards, a wire, or crypto. Scammers like these because the money is hard to get back.",
+      "snippet": "now and buy 4 gift cards at the store."
+    },
+    {
+      "rule": "SCM006",
+      "weight": 2,
+      "title": "Asks you to keep it secret",
+      "why": "The message tells you not to talk to anyone. Scammers want you alone so no one can warn you.",
+      "snippet": "back. Please do not tell anyone, not even Mom."
+    },
+    {
+      "rule": "SCM008",
+      "weight": 1,
+      "title": "Claims to be an authority or a family member",
+      "why": "The message names an agency, a bank, or a relative in need, and it also hurries you, threatens you, or asks for odd payment.",
+      "snippet": "it is me, your grandchild. I am in"
+    }
+  ],
+  "advice": [
+    "Do not click, reply, or call the number in the message (CISA, Recognize and Report Phishing).",
+    "Contact the organization with a phone number or site you already trust, such as the number on your card or your bill (FTC consumer advice).",
+    "Never pay with gift cards, a wire transfer, or crypto because someone demands it (FTC consumer advice).",
+    "If you paid or gave a code, call your bank or card issuer at once.",
+    "Report scams to the FTC (ReportFraud.ftc.gov) in the United States, or to your national consumer authority elsewhere."
+  ],
+  "note": "No warning signs found does not mean the message is safe. Check with someone you trust."
+}

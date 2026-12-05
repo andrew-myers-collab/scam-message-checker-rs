@@ -1,0 +1,56 @@
+MESSAGE CHECK
+Result: MANY warning signs found (score 12)
+
+[SCM002] Makes a threat (weight 3)
+      The message scares you with arrest, a lawsuit, or a locked
+      account. Fear is a tool scammers use to make you obey.
+      Found: "Your account has been suspended. Review it at"
+
+[SCM006] Asks you to keep it secret (weight 2)
+      The message tells you not to talk to anyone. Scammers want you
+      alone so no one can warn you.
+      Found: "today. Do not share this with your bank."
+
+[SCM008] Claims to be an authority or a family member (weight 1)
+      The message names an agency, a bank, or a relative in need, and it
+      also hurries you, threatens you, or asks for odd payment.
+      Found: "this with your bank."
+
+[SCM010] Link text and link target do not match (weight 2)
+      The words you see in a link name one site, but the link goes to
+      another site.
+      Found: "www.example.com/account -> login.example.net"
+
+[SCM011] Asks you to call or text a number in the message (weight 1)
+      The message tells you to call or text a phone number it gives. Use
+      a number from your card, your bill, or the official site instead.
+      Found: "or call (555) 555-0199 today. Do not"
+
+[SCM012] Sender and reply address do not match (weight 2)
+      The email comes from one address, but replies go to a different
+      address.
+      Found: "From: "billing@example.org" <alerts@mail.example.com> /
+      Reply-To: alerts@mail.example.com"
+
+[SCM014] Uses a generic greeting (weight 1)
+      The message does not use your name. It says things like "dear
+      customer". Real companies you deal with often use your name.
+      Found: "your records Dear valued customer, Your account"
+
++----------------------------------------------------------------------+
+| WHAT TO DO NOW                                                       |
+| 1. Do not click, reply, or call the number in the message (CISA,     |
+|    Recognize and Report Phishing).                                   |
+| 2. Contact the organization with a phone number or site you already  |
+|    trust, such as the number on your card or your bill (FTC consumer |
+|    advice).                                                          |
+| 3. Never pay with gift cards, a wire transfer, or crypto because     |
+|    someone demands it (FTC consumer advice).                         |
+| 4. If you paid or gave a code, call your bank or card issuer at      |
+|    once.                                                             |
+| 5. Report scams to the FTC (ReportFraud.ftc.gov) in the United       |
+|    States, or to your national consumer authority elsewhere.         |
++----------------------------------------------------------------------+
+
+No warning signs found does not mean the message is safe. Check with
+someone you trust.

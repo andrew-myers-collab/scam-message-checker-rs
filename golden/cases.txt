@@ -1,0 +1,17 @@
+clinic-reminder 0
+edge-bom-crlf 1
+edge-email-clean 0
+edge-empty 0
+edge-html-email 1
+edge-links-long 1
+fake-invoice-attachment 1
+gift-card-grandchild 1
+library-due-date 0
+lunch-plan 0
+parcel-fee-link 1
+prize-and-fee 1
+recipe 0
+remote-support-popup 1
+reply-to-mismatch 1
+tax-threat-callback 1
+utility-bill-notice 0

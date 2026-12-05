@@ -1,0 +1,10 @@
+From: "billing@example.org" <alerts@mail.example.com>
+Reply-To: alerts@mail.example.com
+Subject: Account notice
+  for your records
+
+Dear valued customer,
+
+Your account has been suspended. Review it at
+<a class="btn" href="https://login.example.net/verify">www.example.com/account</a>
+or call (555) 555-0199 today. Do not share this with your bank.

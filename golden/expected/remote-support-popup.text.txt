@@ -1,0 +1,32 @@
+MESSAGE CHECK
+Result: MANY warning signs found (score 6)
+
+[SCM004] Asks for a secret (weight 3)
+      The message asks for a password, PIN, code, or ID number. A real
+      company does not ask you to send these.
+      Found: "read us the verification code that appears"
+
+[SCM005] Asks for remote access to your device (weight 3)
+      The message asks you to install a program or let someone connect
+      to your computer. This lets a stranger see and control your
+      device.
+      Found: "virus. Please install our remote access tool so we can
+      fix"
+
++----------------------------------------------------------------------+
+| WHAT TO DO NOW                                                       |
+| 1. Do not click, reply, or call the number in the message (CISA,     |
+|    Recognize and Report Phishing).                                   |
+| 2. Contact the organization with a phone number or site you already  |
+|    trust, such as the number on your card or your bill (FTC consumer |
+|    advice).                                                          |
+| 3. Never pay with gift cards, a wire transfer, or crypto because     |
+|    someone demands it (FTC consumer advice).                         |
+| 4. If you paid or gave a code, call your bank or card issuer at      |
+|    once.                                                             |
+| 5. Report scams to the FTC (ReportFraud.ftc.gov) in the United       |
+|    States, or to your national consumer authority elsewhere.         |
++----------------------------------------------------------------------+
+
+No warning signs found does not mean the message is safe. Check with
+someone you trust.

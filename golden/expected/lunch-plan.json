@@ -1,0 +1,13 @@
+{
+  "band": "none",
+  "score": 0,
+  "findings": [],
+  "advice": [
+    "Do not click, reply, or call the number in the message (CISA, Recognize and Report Phishing).",
+    "Contact the organization with a phone number or site you already trust, such as the number on your card or your bill (FTC consumer advice).",
+    "Never pay with gift cards, a wire transfer, or crypto because someone demands it (FTC consumer advice).",
+    "If you paid or gave a code, call your bank or card issuer at once.",
+    "Report scams to the FTC (ReportFraud.ftc.gov) in the United States, or to your national consumer authority elsewhere."
+  ],
+  "note": "No warning signs found does not mean the message is safe. Check with someone you trust."
+}

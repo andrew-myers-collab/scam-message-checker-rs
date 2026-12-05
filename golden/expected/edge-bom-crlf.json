@@ -1,0 +1,35 @@
+{
+  "band": "many",
+  "score": 6,
+  "findings": [
+    {
+      "rule": "SCM001",
+      "weight": 2,
+      "title": "Rushes you to act",
+      "why": "The message tries to make you hurry. Scammers do this so you do not stop to think. Real offices give you time to check.",
+      "snippet": "This is your final notice."
+    },
+    {
+      "rule": "SCM004",
+      "weight": 3,
+      "title": "Asks for a secret",
+      "why": "The message asks for a password, PIN, code, or ID number. A real company does not ask you to send these.",
+      "snippet": "Hello, Your PIN code is"
+    },
+    {
+      "rule": "SCM011",
+      "weight": 1,
+      "title": "Asks you to call or text a number in the message",
+      "why": "The message tells you to call or text a phone number it gives. Use a number from your card, your bill, or the official site instead.",
+      "snippet": "is needed. Text 555.555.0123 now. This is"
+    }
+  ],
+  "advice": [
+    "Do not click, reply, or call the number in the message (CISA, Recognize and Report Phishing).",
+    "Contact the organization with a phone number or site you already trust, such as the number on your card or your bill (FTC consumer advice).",
+    "Never pay with gift cards, a wire transfer, or crypto because someone demands it (FTC consumer advice).",
+    "If you paid or gave a code, call your bank or card issuer at once.",
+    "Report scams to the FTC (ReportFraud.ftc.gov) in the United States, or to your national consumer authority elsewhere."
+  ],
+  "note": "No warning signs found does not mean the message is safe. Check with someone you trust."
+}

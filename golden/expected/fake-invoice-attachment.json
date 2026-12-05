@@ -1,0 +1,28 @@
+{
+  "band": "some",
+  "score": 3,
+  "findings": [
+    {
+      "rule": "SCM013",
+      "weight": 2,
+      "title": "Names a risky attachment",
+      "why": "The message names a file type that can run programs, or a file with two endings like .pdf.exe.",
+      "snippet": "Open invoice.pdf.exe to see the"
+    },
+    {
+      "rule": "SCM014",
+      "weight": 1,
+      "title": "Uses a generic greeting",
+      "why": "The message does not use your name. It says things like \"dear customer\". Real companies you deal with often use your name.",
+      "snippet": "Dear customer, Your invoice"
+    }
+  ],
+  "advice": [
+    "Do not click, reply, or call the number in the message (CISA, Recognize and Report Phishing).",
+    "Contact the organization with a phone number or site you already trust, such as the number on your card or your bill (FTC consumer advice).",
+    "Never pay with gift cards, a wire transfer, or crypto because someone demands it (FTC consumer advice).",
+    "If you paid or gave a code, call your bank or card issuer at once.",
+    "Report scams to the FTC (ReportFraud.ftc.gov) in the United States, or to your national consumer authority elsewhere."
+  ],
+  "note": "No warning signs found does not mean the message is safe. Check with someone you trust."
+}

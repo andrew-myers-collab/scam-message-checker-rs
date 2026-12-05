@@ -1,0 +1,47 @@
+MESSAGE CHECK
+Result: MANY warning signs found (score 10)
+
+[SCM001] Rushes you to act (weight 2)
+      The message tries to make you hurry. Scammers do this so you do
+      not stop to think. Real offices give you time to check.
+      Found: "Act now: open"
+
+[SCM006] Asks you to keep it secret (weight 2)
+      The message tells you not to talk to anyone. Scammers want you
+      alone so no one can warn you.
+      Found: "now pending. Don’t tell anyone. Earn $500 per"
+
+[SCM007] Offers something too good to be true (weight 2)
+      The message offers a prize, a refund, or easy money. Real prizes
+      do not ask you to pay first.
+      Found: "You’ve won! A refund is"
+
+[SCM009] Has a link that looks odd (weight 2)
+      A link in the message looks wrong. It may use numbers, a lookalike
+      spelling, or a short form that hides where it goes. Do not click
+      it.
+      Found: "https://very-long-sub-domain-name.for-a.test-
+      only.example/path/that/keeps/going/and/going/on"
+
+[SCM013] Names a risky attachment (weight 2)
+      The message names a file type that can run programs, or a file
+      with two endings like .pdf.exe.
+      Found: "money. Open report.docx.vbs to claim."
+
++----------------------------------------------------------------------+
+| WHAT TO DO NOW                                                       |
+| 1. Do not click, reply, or call the number in the message (CISA,     |
+|    Recognize and Report Phishing).                                   |
+| 2. Contact the organization with a phone number or site you already  |
+|    trust, such as the number on your card or your bill (FTC consumer |
+|    advice).                                                          |
+| 3. Never pay with gift cards, a wire transfer, or crypto because     |
+|    someone demands it (FTC consumer advice).                         |
+| 4. If you paid or gave a code, call your bank or card issuer at      |
+|    once.                                                             |
+| 5. Report scams to the FTC (ReportFraud.ftc.gov) in the United       |
+|    States, or to your national consumer authority elsewhere.         |
++----------------------------------------------------------------------+
+
+No warning signs found does not mean the message is safe. Check with
+someone you trust.

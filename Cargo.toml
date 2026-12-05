@@ -1,0 +1,19 @@
+[package]
+name = "scam-message-checker-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Local rule-based checker that lists warning signs in one message (Rust port of scam-message-checker)."
+publish = false
+
+[lib]
+name = "scamcheck_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "scamcheck"
+path = "src/main.rs"
+
+[dependencies]
+# Backtracking regex with look-around, so the patterns keep the same meaning as the original.
+fancy-regex = "=0.14.0"
