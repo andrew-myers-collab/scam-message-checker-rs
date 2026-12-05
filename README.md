@@ -1,5 +1,7 @@
 # scam-message-checker-rs
 
+[![ci](https://github.com/andrew-myers-collab/scam-message-checker-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/scam-message-checker-rs/actions/workflows/ci.yml)
+
 A Rust port of `scam-message-checker` (Python). Same 14 rules, same rule IDs, same scores, same reports, same exit codes.
 
 ## Problem
